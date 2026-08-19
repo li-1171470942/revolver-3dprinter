@@ -65,5 +65,5 @@
 ## 近期待办（Next Actions）
 
 1. 创建 GitHub 仓库并推送骨架
-2. 撰写 V1 选型对比文档（型材 / 主板 / 运动组件）
-3. 热端标准接口规格草案（docs/hardware/）
+2. 撰写 V1 选型对比文档（型材 / 主板 / 运动组件）✅
+3. 热端标准接口规格草案（docs/hardware/）✅（见 [hotend-module-spec.md](hardware/hotend-module-spec.md)）

@@ -131,7 +131,7 @@ flowchart LR
 | 组件 | 选型 | 说明 |
 |---|---|---|
 | 热床 | 铸铝 300×300 + AC 硅胶垫 500W + SSR + PEI 弹簧钢板 | Trident 标准；500W 覆盖 110°C 上限 |
-| 热端（V1 打底） | Rapido HF / Revo Voron / Dragon HF | 高流量，工程料友好；**注意：V2 起热端装进标准化热端模块，V1 的热端选型要为"模块化封装"留余量**（见热端接口规格草案） |
+| 热端（V1 打底） | Rapido HF / Revo Voron / Dragon HF | 高流量，工程料友好；**V2 起热端装进标准化热端模块，V1 热端选型须满足[热端模块接口规格](hotend-module-spec.md) §8 约束**（可装入模块包络 ≤60×45×120 / 加热芯 24V 60W / 喉管适配入料口 20mm 参考位）；加热芯规格需核实兼容性 |
 | 挤出机 | Clockwork 2（齿轮式直驱）| Voron 标准，维护成熟 |
 | 探针 | Voron TAP（推荐）/ Beacon / Klicky | TAP 性价比高、无 Z 偏移补偿；Beacon 精度最高（V4 工位对接也建议 Beacon 类接触式/无接触方案） |
 | 仓温控制 | V1 可选装：腔体加热器 + 温控 + 排气扇 + HEPA | 工程料刚需；V1 基础版先做"封闭+排气+HEPA"，仓温加热器作为选装件 |
@@ -200,7 +200,7 @@ flowchart LR
 剩余待办：
 
 1. **采购决策**：散件自配 vs 国内套件（Siboor/FORMbot Trident 300）+ 预埋改装件——建议套件路线；
-2. **热端接口规格草案**（`docs/hardware/hotend-module-spec.md`）：V1 热端选型必须与 V2 标准化热端模块规格对齐，先定规格再定 V1 热端型号；
+2. **热端接口规格草案** ✅（见 [hotend-module-spec.md](hotend-module-spec.md)）：V1 热端选型必须与 V2 标准化热端模块规格对齐；**下一步：核实 Rapido HF 加热芯规格是否满足 24V 60W 约束，决定 V1 热端型号**；
 3. **CAD 结构设计**（M3）：在 Trident 原始 CAD 基础上加预埋接口件，产出 `cad/` 下的衍生分支；
 4. **BOM 明细核实**：按模块逐项询价，更新第 8 节预算表。
 

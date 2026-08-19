@@ -28,7 +28,7 @@ Revolver 是一个**模块化、可升级**的 3D 打印机开源项目：Z 动�
 - [开发路线图](docs/roadmap.md) — 路线与决策门
 - [衍生来源与致谢](docs/credits.md) — V1/V2 参考项目与许可证
 - [V1 平台选型](docs/hardware/v1-platform-selection.md) — 底子对比与 BOM 框架
-- [硬件接口](docs/hardware/) — 热端模块标准接口规格（施工中）
+- [热端模块接口规格](docs/hardware/hotend-module-spec.md) — 机械 / 气密 / 电气三接口标准（草案 v0.1）
 
 ## 目录结构
 
