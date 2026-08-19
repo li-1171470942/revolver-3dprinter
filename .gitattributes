@@ -1,0 +1,14 @@
+* text=auto
+*.md text
+*.txt text
+*.cfg text
+*.py text
+*.json text
+*.yaml text
+*.yml text
+*.svg text
+*.png binary
+*.jpg binary
+*.step binary
+*.stl binary
+*.3mf binary

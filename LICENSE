@@ -1,0 +1,23 @@
+Revolver — Open Source License Notice
+
+This repository is multi-licensed. Each part of the project is released
+under its own license:
+
+  Software / firmware (firmware/, configs/):
+    GNU General Public License v3.0 (GPL-3.0)
+    SPDX: GPL-3.0-only
+    Full text: https://www.gnu.org/licenses/gpl-3.0.txt
+
+  Hardware / CAD (cad/):
+    CERN Open Hardware Licence Version 2 — Strongly Reciprocal (CERN-OHL-S-2.0)
+    SPDX: CERN-OHL-S-2.0
+    Full text: https://www.ohwr.org/cern_ohl_s_v2.txt
+
+  Documentation (docs/, README.md):
+    Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+    SPDX: CC-BY-SA-4.0
+    Full text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Unless otherwise noted, files in each directory are governed by the
+license listed above for that directory. When in doubt, ask in the
+project's Discussion forum before using any part of this repository.

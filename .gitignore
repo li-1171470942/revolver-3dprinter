@@ -1,0 +1,27 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# CAD temp / backups
+*.bak
+*~
+~$*
+
+# Python (firmware tooling)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Klipper local configs
+printer.cfg.local
+*.cfg.bak
+
+# IDE / editors
+.vscode/
+.idea/
+
+# Logs & temp
+*.log
+*.tmp
